@@ -15,7 +15,11 @@ class FakeTaskRepository implements TaskRepository {
   }
 
   @override
-  Future<Task> createTask(String title, String description, String priority) async {
+  Future<Task> createTask(
+    String title,
+    String description,
+    String priority,
+  ) async {
     final task = Task(
       id: items.length + 1,
       title: title,

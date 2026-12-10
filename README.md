@@ -56,3 +56,26 @@ DELETE /tasks/:id eliminar tarea
 
 La API concreta se elegirá después. Estas rutas son requisitos, no
 direcciones de un servidor ya conectado.
+
+## TaskFlow
+Problema y usuario objetivo.
+
+## Requisitos
+Flutter SDK, Android SDK y un emulador o teléfono.
+
+## Instalación
+flutter pub get
+flutter run
+
+## Arquitectura
+View → ViewModel → Repository → TaskApiService → API.
+
+## API y limitaciones
+URL, endpoints, campos JSON y qué cambios son simulados.
+
+## Pruebas
+flutter analyze
+flutter test
+
+## Capturas
+Lista, detalle, formulario y manejo de errores.
